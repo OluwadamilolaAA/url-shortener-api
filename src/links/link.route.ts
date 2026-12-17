@@ -7,7 +7,8 @@ import validate from "../middleware/validate.middleware.js";
 const router = Router();
 
 router.post("/shorten", validate(shortenUrlSchema), createShortenLink);
-router.get("/:code", redirectLink);
 router.get("/stats/:code", getLinkStats);
+router.get("/:code", redirectLink);
+
 
 export default router;

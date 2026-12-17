@@ -1,6 +1,5 @@
 import Link from "./link.model.js";
 import generateCode from "../utils/generate-code.js";
-import { linkSync } from "node:fs";
 
 interface CreateLinkInput {
     originalUrl: string

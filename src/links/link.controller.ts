@@ -6,7 +6,7 @@ export const createShortenLink = async (req: Request, res: Response) => {
 
     const baseUrl = process.env.BASE_URL || "http://localhost:3000";
 
-    const shortUrl = `${baseUrl}/api/${link.shortCode}`;
+    const shortUrl = `${baseUrl}/${link.shortCode}`;
 
     res.status(201).json({
         shortUrl,
@@ -57,7 +57,7 @@ export const getLinkStats = async (req: Request, res: Response) => {
 
     res.status(200).json({
         code: link.shortCode,
-        originalUrl: link.originalUrl,
+        url: link.originalUrl,
         clicks: link.clicks,
         createdAt: link.createdAt,
     });

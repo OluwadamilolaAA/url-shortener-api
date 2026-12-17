@@ -7,12 +7,13 @@ const app = express();
 
 app.use(express.json());
 
-app.use("/api", linkRoutes)
 app.get("/", (req, res) => {
   res.status(200).json({
     message: "URL Shortener API is running!",
   });
 });
+
+app.use("/", linkRoutes)
 
 app.use(errorHandler);
 
